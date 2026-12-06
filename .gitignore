@@ -1,0 +1,4 @@
+# GX Works / GX Developer project caches
+*.tmp
+*.bak
+~*/
